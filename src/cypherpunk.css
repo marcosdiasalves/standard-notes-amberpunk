@@ -1,5 +1,5 @@
 /*
-  Cypherpunk: a green-phosphor terminal theme for Standard Notes.
+  Amberpunk: a green-phosphor terminal theme for Standard Notes.
 
   Standard Notes loads this file in the app and in every editor iframe, so
   element-level defaults stay low-specificity (:where) and anything that only
@@ -9,21 +9,21 @@
 /* ---- Palette ---------------------------------------------------------- */
 
 :root {
-  --cp-void: #050805;
-  --cp-panel: #0b130d;
-  --cp-raised: #0f1c12;
+  --cp-void: #080604;
+  --cp-panel: #140f0a;
+  --cp-raised: #1f170f;
   --cp-raised-2: #15281a;
   --cp-hover: #0f2216;
-  --cp-selected: #133520;
-  --cp-text: #a6ffbf;
-  --cp-text-soft: #8fe6a8;
-  --cp-muted: #4fbf6a;
-  --cp-subtle: #5aa86f;
+  --cp-selected: #33220a;
+  --cp-text: #ffdca8;
+  --cp-text-soft: #f2c480;
+  --cp-muted: #b88438;
+  --cp-subtle: #c29044;
   --cp-dim: #3a6e48;
-  --cp-line: #2a7a40;
-  --cp-line-strong: #2f8a49;
-  --cp-phosphor: #00ff41;
-  --cp-ink: #001a07;
+  --cp-line: #9c6a22;
+  --cp-line-strong: #8a5e22;
+  --cp-phosphor: #ffb000;
+  --cp-ink: #1a1000;
   --cp-amber: #ffb000;
   --cp-red: #ff4d4d;
   --cp-glow: rgb(0 255 65 / 0.45);
@@ -33,9 +33,9 @@
 
   /* Must stay a literal 6-digit hex: the app parses it for the status bar,
      the browser theme color and translucent menus. */
-  --sn-stylekit-background-color: #050805;
+  --sn-stylekit-background-color: #080604;
   --sn-stylekit-theme-type: dark;
-  --sn-stylekit-theme-name: cypherpunk;
+  --sn-stylekit-theme-name: amberpunk;
 
   --sn-stylekit-foreground-color: var(--cp-text);
   --sn-stylekit-border-color: var(--cp-line);
@@ -61,7 +61,7 @@
   --sn-stylekit-info-backdrop-color: rgb(0 255 65 / 0.1);
   --sn-stylekit-neutral-color: var(--cp-muted);
   --sn-stylekit-neutral-contrast-color: var(--cp-ink);
-  --sn-stylekit-success-color: #39e75f;
+  --sn-stylekit-success-color: #e5a93c;
   --sn-stylekit-success-contrast-color: var(--cp-ink);
   --sn-stylekit-warning-color: var(--cp-amber);
   --sn-stylekit-warning-contrast-color: #1f1400;

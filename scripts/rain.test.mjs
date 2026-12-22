@@ -139,7 +139,7 @@ test('rain CSS inlines every tile and nothing else', () => {
   assert.doesNotMatch(rainCss, /inline:/)
   assert.doesNotMatch(rainCss, /@import/)
   for (const [, url] of rainCss.matchAll(/url\(\s*["']?([^"')]*)/g)) assert.match(url, /^data:image\/svg\+xml,/)
-  assert.equal(rainCss.replaceAll('http://www.w3.org/2000/svg', '').match(/https?:\/\/(?!github\.com\/nickstruglia\/)/), null)
+  assert.equal(rainCss.replaceAll('http://www.w3.org/2000/svg', '').match(/https?:\/\/(?!github\.com\/(nickstruglia|marcosdiasalves)\/)/), null)
 })
 
 for (const key of ['rain', 'scanlines']) {
