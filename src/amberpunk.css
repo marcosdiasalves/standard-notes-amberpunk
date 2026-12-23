@@ -56,7 +56,7 @@
   --sn-stylekit-paragraph-text-color: var(--cp-text-soft);
 
   --sn-stylekit-info-color: var(--cp-phosphor);
-  --sn-stylekit-info-color-darkened: #00c934;
+  --sn-stylekit-info-color-darkened: #cc8c00;
   --sn-stylekit-info-contrast-color: var(--cp-ink);
   --sn-stylekit-info-backdrop-color: rgb(255 176 0 / 0.1);
   --sn-stylekit-neutral-color: var(--cp-muted);
@@ -77,14 +77,14 @@
   --sn-stylekit-general-border-radius: 4px;
 
   /* Passive colors run from strongest text (0) to faintest surface (6). */
-  --sn-stylekit-passive-color-0: #86d99c;
+  --sn-stylekit-passive-color-0: #d9a959;
   --sn-stylekit-passive-color-1: var(--cp-subtle);
   --sn-stylekit-passive-color-2: var(--cp-dim);
-  --sn-stylekit-passive-color-3: #1a4226;
-  --sn-stylekit-passive-color-4: #12241a;
+  --sn-stylekit-passive-color-3: #3d2a0f;
+  --sn-stylekit-passive-color-4: #261b0c;
   --sn-stylekit-passive-color-4-opacity-variant: rgb(255 176 0 / 0.16);
-  --sn-stylekit-passive-color-5: #0d1a11;
-  --sn-stylekit-passive-color-6: #112016;
+  --sn-stylekit-passive-color-5: #1a1208;
+  --sn-stylekit-passive-color-6: #21170a;
   --sn-stylekit-passive-color-super-light: var(--cp-panel);
 
   /* Note-type icons and the selected note's edge. */
@@ -92,7 +92,7 @@
   --sn-stylekit-accessory-tint-color-2: #ff6fb5;
   --sn-stylekit-accessory-tint-color-3: var(--cp-amber);
   --sn-stylekit-accessory-tint-color-4: #a98bff;
-  --sn-stylekit-accessory-tint-color-5: #2ff3e0;
+  --sn-stylekit-accessory-tint-color-5: #ffd166;
   --sn-stylekit-accessory-tint-color-6: #ff9a52;
 
   --sn-stylekit-sans-serif-font: var(--cp-font);
@@ -347,7 +347,7 @@ body[class*="-desktop"] [role="menu"] [role^="menuitem"]:focus-visible {
 .Lexical__tokenProperty { color: #ff9a52; }
 .Lexical__tokenVariable { color: var(--cp-amber); }
 .Lexical__tokenOperator { color: var(--cp-text); }
-.Lexical__tokenPunctuation { color: #86d99c; }
+.Lexical__tokenPunctuation { color: #d9a959; }
 .Lexical__tokenComment { color: var(--cp-subtle); font-style: italic; }
 
 .Lexical__link {
