@@ -12,7 +12,7 @@
   --cp-void: #080604;
   --cp-panel: #140f0a;
   --cp-raised: #1f170f;
-  --cp-raised-2: #15281a;
+  --cp-raised-2: #2b1e10;
   --cp-hover: #291c08;
   --cp-selected: #33220a;
   --cp-text: #ffdca8;
@@ -26,7 +26,7 @@
   --cp-ink: #1a1000;
   --cp-amber: #ffb000;
   --cp-red: #ff4d4d;
-  --cp-glow: rgb(0 255 65 / 0.45);
+  --cp-glow: rgb(255 176 0 / 0.45);
   --cp-font: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Roboto Mono", "DejaVu Sans Mono", monospace;
 
   color-scheme: dark;
@@ -58,7 +58,7 @@
   --sn-stylekit-info-color: var(--cp-phosphor);
   --sn-stylekit-info-color-darkened: #00c934;
   --sn-stylekit-info-contrast-color: var(--cp-ink);
-  --sn-stylekit-info-backdrop-color: rgb(0 255 65 / 0.1);
+  --sn-stylekit-info-backdrop-color: rgb(255 176 0 / 0.1);
   --sn-stylekit-neutral-color: var(--cp-muted);
   --sn-stylekit-neutral-contrast-color: var(--cp-ink);
   --sn-stylekit-success-color: #e5a93c;
@@ -82,7 +82,7 @@
   --sn-stylekit-passive-color-2: var(--cp-dim);
   --sn-stylekit-passive-color-3: #1a4226;
   --sn-stylekit-passive-color-4: #12241a;
-  --sn-stylekit-passive-color-4-opacity-variant: rgb(79 191 106 / 0.16);
+  --sn-stylekit-passive-color-4-opacity-variant: rgb(255 176 0 / 0.16);
   --sn-stylekit-passive-color-5: #0d1a11;
   --sn-stylekit-passive-color-6: #112016;
   --sn-stylekit-passive-color-super-light: var(--cp-panel);
@@ -250,7 +250,7 @@ body[class*="-desktop"] [role="menu"] [role^="menuitem"]:focus-visible {
 
 .z-toast [role="status"] {
   border: 1px solid var(--cp-line);
-  box-shadow: 0 0 1.25rem rgb(0 255 65 / 0.12);
+  box-shadow: 0 0 1.25rem rgb(255 176 0 / 0.12);
 }
 
 /* ---- Navigation ------------------------------------------------------- */
@@ -311,7 +311,7 @@ body[class*="-desktop"] [role="menu"] [role^="menuitem"]:focus-visible {
 }
 
 #editor-content .plain-editor-search-container textarea.plain-editor-with-search-highlights::selection {
-  background: rgb(0 255 65 / 0.35) !important;
+  background: rgb(255 176 0 / 0.35) !important;
 }
 
 /* ---- Super editor ----------------------------------------------------- */
@@ -352,7 +352,7 @@ body[class*="-desktop"] [role="menu"] [role^="menuitem"]:focus-visible {
 
 .Lexical__link {
   text-decoration: underline;
-  text-decoration-color: rgb(0 255 65 / 0.45);
+  text-decoration-color: rgb(255 176 0 / 0.45);
   text-underline-offset: 0.2em;
 }
 
@@ -366,8 +366,8 @@ body[class*="-desktop"] [role="menu"] [role^="menuitem"]:focus-visible {
 }
 
 .Lexical__hashtag {
-  background-color: rgb(0 255 65 / 0.12);
-  border-bottom-color: rgb(0 255 65 / 0.4);
+  background-color: rgb(255 176 0 / 0.12);
+  border-bottom-color: rgb(255 176 0 / 0.4);
 }
 
 .Lexical__tableCell {
@@ -385,7 +385,7 @@ body[class*="-desktop"] [role="menu"] [role^="menuitem"]:focus-visible {
 }
 
 .Lexical__tableCellSelected {
-  background-color: rgb(0 255 65 / 0.16);
+  background-color: rgb(255 176 0 / 0.16);
 }
 
 .Lexical__tableCellResizeRuler,
