@@ -37,7 +37,7 @@ export const THEMES = [
     zip: 'amberpunk.zip',
     layerable: false,
     budget: 30 * 1024,
-    dock_icon: { type: 'circle', background_color: '#00ff41', foreground_color: '#001a07', border_color: '#00ff41' },
+    dock_icon: { type: 'circle', background_color: '#ffb000', foreground_color: '#1a1000', border_color: '#ffb000' },
   },
   {
     key: 'rain',
@@ -50,7 +50,7 @@ export const THEMES = [
     zip: 'amberpunk-rain.zip',
     layerable: true,
     budget: 60 * 1024,
-    dock_icon: { type: 'circle', background_color: '#0b130d', foreground_color: '#00ff41', border_color: '#00ff41' },
+    dock_icon: { type: 'circle', background_color: '#140f0a', foreground_color: '#ffb000', border_color: '#ffb000' },
   },
   {
     key: 'scanlines',
@@ -62,7 +62,7 @@ export const THEMES = [
     zip: 'amberpunk-scanlines.zip',
     layerable: true,
     budget: 10 * 1024,
-    dock_icon: { type: 'circle', background_color: '#050805', foreground_color: '#4fbf6a', border_color: '#2a7a40' },
+    dock_icon: { type: 'circle', background_color: '#080604', foreground_color: '#e5a93c', border_color: '#8a5e22' },
   },
 ]
 
