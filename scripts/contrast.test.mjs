@@ -312,7 +312,7 @@ const check = (rows) => {
 const { screen, print, printOnly } = rootProperties(css)
 
 test('the base theme is self-contained and within budget', () => {
-  const { budget } = THEMES.find((t) => t.key === 'cypherpunk')
+  const { budget } = THEMES.find((t) => t.key === 'amberpunk')
   const size = Buffer.byteLength(css)
   assert.ok(size <= budget, `dist/index.css is ${size} bytes, budget ${budget}`)
   assert.doesNotMatch(css, /@import/i, 'no @import')
