@@ -1,6 +1,6 @@
 // Builds the published themes into dist/: for each theme its stylesheet,
 // manifest (ext.json) and the zip the desktop app keeps for offline use, plus
-// cypherpunk-import.json, a Standard Notes backup file holding all three
+// amberpunk-import.json, a Standard Notes backup file holding all three
 // themes.
 //
 // The import file exists because the web app cannot install a plugin from a
@@ -24,42 +24,42 @@ const repoUrl = pkg.repository.url.replace(/^git\+/, '').replace(/\.git$/, '')
 // The deploy workflow passes the GitHub Pages URL, so forks publish manifests
 // that point at their own copy.
 export const SITE_URL = slash(process.env.SITE_URL || pkg.homepage)
-export const IMPORT_FILE = 'cypherpunk-import.json'
+export const IMPORT_FILE = 'amberpunk-import.json'
 
 export const THEMES = [
   {
-    key: 'cypherpunk',
-    name: 'Cypherpunk',
-    identifier: 'io.github.nickstruglia.cypherpunk',
+    key: 'amberpunk',
+    name: 'Amberpunk',
+    identifier: 'io.github.nickstruglia.amberpunk',
     description: pkg.description,
-    src: 'src/cypherpunk.css',
+    src: 'src/amberpunk.css',
     dir: '',
-    zip: 'cypherpunk.zip',
+    zip: 'amberpunk.zip',
     layerable: false,
     budget: 30 * 1024,
     dock_icon: { type: 'circle', background_color: '#00ff41', foreground_color: '#001a07', border_color: '#00ff41' },
   },
   {
     key: 'rain',
-    name: 'Cypherpunk Rain',
-    identifier: 'io.github.nickstruglia.cypherpunk.rain',
+    name: 'Amberpunk Rain',
+    identifier: 'io.github.nickstruglia.amberpunk.rain',
     description:
-      'Digital rain behind the Standard Notes sidebar and note list. A layer: turn it on over Cypherpunk or any other theme.',
+      'Digital rain behind the Standard Notes sidebar and note list. A layer: turn it on over Amberpunk or any other theme.',
     src: 'src/rain.css',
     dir: 'rain/',
-    zip: 'cypherpunk-rain.zip',
+    zip: 'amberpunk-rain.zip',
     layerable: true,
     budget: 60 * 1024,
     dock_icon: { type: 'circle', background_color: '#0b130d', foreground_color: '#00ff41', border_color: '#00ff41' },
   },
   {
     key: 'scanlines',
-    name: 'Cypherpunk Scanlines',
-    identifier: 'io.github.nickstruglia.cypherpunk.scanlines',
-    description: 'Faint CRT scanlines over Standard Notes. A layer: turn it on over Cypherpunk or any other theme.',
+    name: 'Amberpunk Scanlines',
+    identifier: 'io.github.nickstruglia.amberpunk.scanlines',
+    description: 'Faint CRT scanlines over Standard Notes. A layer: turn it on over Amberpunk or any other theme.',
     src: 'src/scanlines.css',
     dir: 'scanlines/',
-    zip: 'cypherpunk-scanlines.zip',
+    zip: 'amberpunk-scanlines.zip',
     layerable: true,
     budget: 10 * 1024,
     dock_icon: { type: 'circle', background_color: '#050805', foreground_color: '#4fbf6a', border_color: '#2a7a40' },

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cypherpunk: a green-phosphor theme for Standard Notes</title>
-<meta name="description" content="A green-phosphor cypherpunk theme for Standard Notes, with optional digital-rain and CRT scanline layers. Preview it on a mock layout, then install it.">
+<title>Amberpunk: a green-phosphor theme for Standard Notes</title>
+<meta name="description" content="A green-phosphor amberpunk theme for Standard Notes, with optional digital-rain and CRT scanline layers. Preview it on a mock layout, then install it.">
 <meta name="theme-color" content="#050805">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23050805'/%3E%3Cpath d='M8 10.5l5.5 5.5L8 21.5' fill='none' stroke='%2300ff41' stroke-width='2.6'/%3E%3Crect x='16' y='19' width='8.5' height='2.8' fill='%2300ff41'/%3E%3C/svg%3E">
 <!--
@@ -16,7 +16,7 @@
   theme.
 
   Query string:
-    ?theme=none              no Cypherpunk (the default light look)
+    ?theme=none              no Amberpunk (the default light look)
     ?layers=rain,scanlines   layers to stack on top (also sent to the editor frame)
     ?pane=navigation|items|editor   pane to show first on phones
 -->
@@ -1381,14 +1381,14 @@ svg.icon {
   const params = new URLSearchParams(location.search)
   // Served from dev/ while developing and from the site root once published.
   const base = new URL(/\/dev\/[^/]*$/.test(location.pathname) ? '../' : './', location.href)
-  const files = { cypherpunk: 'index.css', rain: 'rain/index.css', scanlines: 'scanlines/index.css' }
+  const files = { amberpunk: 'index.css', rain: 'rain/index.css', scanlines: 'scanlines/index.css' }
   const order = Object.keys(files)
   const asked = (params.get('layers') || '').split(',').map((key) => key.trim())
   const state = {
     theme: params.get('theme') !== 'none',
     layers: new Set(['rain', 'scanlines'].filter((key) => asked.includes(key))),
   }
-  const active = () => order.filter((key) => (key === 'cypherpunk' ? state.theme : state.layers.has(key)))
+  const active = () => order.filter((key) => (key === 'amberpunk' ? state.theme : state.layers.has(key)))
   const urls = () => active().map((key) => new URL(files[key], base).href)
   const loaded = new WeakMap()
   const listeners = []
@@ -1433,7 +1433,7 @@ svg.icon {
     })
   }
 
-  window.cypherpunkPreview = { state, base, urls, apply, onApplied: (listener) => listeners.push(listener) }
+  window.amberpunkPreview = { state, base, urls, apply, onApplied: (listener) => listeners.push(listener) }
   apply()
 })()
 </script>
@@ -1480,13 +1480,13 @@ svg.icon {
     <div class="brand">
       <svg class="brand-mark" aria-hidden="true"><use href="#i-mark"/></svg>
       <div class="brand-text">
-        <h1 class="brand-name">Cypherpunk</h1>
+        <h1 class="brand-name">Amberpunk</h1>
         <span class="brand-tagline">Theme preview on a mock<span class="wide"> Standard Notes</span> layout</span>
       </div>
     </div>
     <div class="bar-controls" role="group" aria-label="Themes">
       <span class="bar-label">Try it:</span>
-      <button type="button" class="toggle" data-key="cypherpunk" aria-pressed="true"><span class="switch" aria-hidden="true"></span>Theme</button>
+      <button type="button" class="toggle" data-key="amberpunk" aria-pressed="true"><span class="switch" aria-hidden="true"></span>Theme</button>
       <button type="button" class="toggle" data-key="rain" aria-pressed="false"><span class="switch" aria-hidden="true"></span>Rain</button>
       <button type="button" class="toggle" data-key="scanlines" aria-pressed="false"><span class="switch" aria-hidden="true"></span>Scanlines</button>
     </div>
@@ -1569,11 +1569,11 @@ svg.icon {
                 <div class="item-meta">Sep 28 <span class="item-tag">ops</span></div>
               </div>
             </div>
-            <div class="content-list-item" role="option" tabindex="0" aria-selected="false" style="--tint: var(--sn-stylekit-accessory-tint-color-1)" data-body="A Cypherpunk's Manifesto, Eric Hughes (1993).&#10;Applied Cryptography, Bruce Schneier.&#10;The Code Book, Simon Singh.">
+            <div class="content-list-item" role="option" tabindex="0" aria-selected="false" style="--tint: var(--sn-stylekit-accessory-tint-color-1)" data-body="A Amberpunk's Manifesto, Eric Hughes (1993).&#10;Applied Cryptography, Bruce Schneier.&#10;The Code Book, Simon Singh.">
               <svg class="icon item-icon" aria-hidden="true"><use href="#i-notes"/></svg>
               <div class="item-body">
                 <div class="item-title font-semibold"><span class="item-title-text">Reading list</span></div>
-                <p class="item-preview">A Cypherpunk's Manifesto, Eric Hughes (1993). Applied Cryptography, Bruce Schneier. The Code Book, Simon Singh.</p>
+                <p class="item-preview">A Amberpunk's Manifesto, Eric Hughes (1993). Applied Cryptography, Bruce Schneier. The Code Book, Simon Singh.</p>
                 <div class="item-meta">Sep 21 <span class="item-tag">reading</span></div>
               </div>
             </div>
@@ -1611,7 +1611,7 @@ svg.icon {
                   <li class="Lexical__listItem">Everything that leaves this device is encrypted first.</li>
                   <li class="Lexical__listItem">Tag notes like <span class="Lexical__hashtag">#offline</span> so they are easy to find in an emergency.</li>
                 </ul>
-                <blockquote class="Lexical__quote">Privacy is necessary for an open society in the electronic age.<cite>Eric Hughes, A Cypherpunk's Manifesto (1993)</cite></blockquote>
+                <blockquote class="Lexical__quote">Privacy is necessary for an open society in the electronic age.<cite>Eric Hughes, A Amberpunk's Manifesto (1993)</cite></blockquote>
                 <h3 class="Lexical__h3">Before a release</h3>
                 <ul class="Lexical__ul Lexical__checkList">
                   <li class="Lexical__listItem Lexical__listItemChecked" role="checkbox" aria-checked="true">Verify the signature on the download</li>
@@ -1707,7 +1707,7 @@ svg.icon {
   <section id="install" class="site-section alt" aria-labelledby="install-title">
     <div class="inner">
       <h2 id="install-title">Install</h2>
-      <p class="lede">Cypherpunk is the main theme. Rain and Scanlines are layers: switch them on over Cypherpunk, or over any other theme.</p>
+      <p class="lede">Amberpunk is the main theme. Rain and Scanlines are layers: switch them on over Amberpunk, or over any other theme.</p>
       <div class="grid install-grid">
         <div class="card">
           <h3 class="card-title">Desktop and phone apps</h3>
@@ -1716,12 +1716,12 @@ svg.icon {
             <li>Paste a link, choose <span class="path">Install</span>, then <span class="path">Install</span> again to confirm. Repeat for each layer you want.</li>
           </ol>
           <ul class="url-list">
-            <li class="url-row"><span class="url-name">Cypherpunk</span><code id="url-cypherpunk" data-path="ext.json">https://nickstruglia.github.io/standard-notes-cypherpunk/ext.json</code><button type="button" class="sn-button small" data-copy="url-cypherpunk"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
-            <li class="url-row"><span class="url-name">Rain</span><code id="url-rain" data-path="rain/ext.json">https://nickstruglia.github.io/standard-notes-cypherpunk/rain/ext.json</code><button type="button" class="sn-button small" data-copy="url-rain"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
-            <li class="url-row"><span class="url-name">Scanlines</span><code id="url-scanlines" data-path="scanlines/ext.json">https://nickstruglia.github.io/standard-notes-cypherpunk/scanlines/ext.json</code><button type="button" class="sn-button small" data-copy="url-scanlines"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
+            <li class="url-row"><span class="url-name">Amberpunk</span><code id="url-amberpunk" data-path="ext.json">https://nickstruglia.github.io/standard-notes-amberpunk/ext.json</code><button type="button" class="sn-button small" data-copy="url-amberpunk"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
+            <li class="url-row"><span class="url-name">Rain</span><code id="url-rain" data-path="rain/ext.json">https://nickstruglia.github.io/standard-notes-amberpunk/rain/ext.json</code><button type="button" class="sn-button small" data-copy="url-rain"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
+            <li class="url-row"><span class="url-name">Scanlines</span><code id="url-scanlines" data-path="scanlines/ext.json">https://nickstruglia.github.io/standard-notes-amberpunk/scanlines/ext.json</code><button type="button" class="sn-button small" data-copy="url-scanlines"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
           </ul>
           <ol class="steps" start="3" style="counter-reset: step 2">
-            <li>Open the palette menu at the bottom of the sidebar and pick <span class="path">Cypherpunk</span>. The layers turn on and off in the same menu.</li>
+            <li>Open the palette menu at the bottom of the sidebar and pick <span class="path">Amberpunk</span>. The layers turn on and off in the same menu.</li>
           </ol>
           <p class="fine">Updates arrive by themselves: phones load the theme from this site, and the desktop app checks for a new version when it starts.</p>
         </div>
@@ -1729,7 +1729,7 @@ svg.icon {
           <h3 class="card-title">Web app</h3>
           <p class="fine" style="margin-bottom: 14px">The web app can't install plugins from a link. If you're signed in, install on a desktop or phone and the themes sync to the web app. Otherwise, import them from a small backup file:</p>
           <ol class="steps">
-            <li><a id="import-file" class="sn-button primary" href="cypherpunk-import.json" download="cypherpunk-import.json"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download cypherpunk-import.json</a></li>
+            <li><a id="import-file" class="sn-button primary" href="amberpunk-import.json" download="amberpunk-import.json"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download amberpunk-import.json</a></li>
             <li>Open <span class="path">Preferences &rsaquo; Backups &rsaquo; Import backup</span> and choose the file, then pick the themes from the palette menu.</li>
           </ol>
           <p class="fine">Used the file in the desktop app? Restart it once before choosing the theme.</p>
@@ -1740,12 +1740,12 @@ svg.icon {
 </main>
 
 <footer class="site-footer">
-  Cypherpunk for Standard Notes &middot; <a href="https://github.com/nickstruglia/standard-notes-cypherpunk">Source on GitHub</a> &middot; MIT License &middot; &copy; 2026 Nicholas Truglia &middot; An independent theme, not made by Standard Notes.
+  Amberpunk for Standard Notes &middot; <a href="https://github.com/nickstruglia/standard-notes-amberpunk">Source on GitHub</a> &middot; MIT License &middot; &copy; 2026 Nicholas Truglia &middot; An independent theme, not made by Standard Notes.
 </footer>
 
 <script>
 (() => {
-  const preview = window.cypherpunkPreview
+  const preview = window.amberpunkPreview
   const { state } = preview
   const params = new URLSearchParams(location.search)
   const phone = matchMedia('(max-width: 767.98px)')
@@ -1754,7 +1754,7 @@ svg.icon {
 
   const toggles = [...document.querySelectorAll('.toggle[data-key]')]
   const frame = document.getElementById('editor-frame')
-  const isOn = (key) => (key === 'cypherpunk' ? state.theme : state.layers.has(key))
+  const isOn = (key) => (key === 'amberpunk' ? state.theme : state.layers.has(key))
 
   const writeUrl = () => {
     const query = new URLSearchParams(location.search)
@@ -1771,7 +1771,7 @@ svg.icon {
     toggle.setAttribute('aria-pressed', String(isOn(toggle.dataset.key)))
     toggle.addEventListener('click', () => {
       const key = toggle.dataset.key
-      if (key === 'cypherpunk') state.theme = !state.theme
+      if (key === 'amberpunk') state.theme = !state.theme
       else if (state.layers.has(key)) state.layers.delete(key)
       else state.layers.add(key)
       toggle.setAttribute('aria-pressed', String(isOn(key)))
@@ -1869,7 +1869,7 @@ svg.icon {
 
   // On GitHub Pages the links follow the site they are served from, so a fork
   // shows its own URLs. Anywhere else they show the published ones.
-  document.getElementById('import-file').href = new URL('cypherpunk-import.json', preview.base).href
+  document.getElementById('import-file').href = new URL('amberpunk-import.json', preview.base).href
   if (location.hostname.endsWith('.github.io')) {
     for (const code of document.querySelectorAll('code[data-path]')) {
       code.textContent = new URL(code.dataset.path, preview.base).href
