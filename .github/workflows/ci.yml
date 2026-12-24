@@ -22,7 +22,6 @@ jobs:
       - run: npm ci --ignore-scripts
       # Builds dist/, then checks the stylesheets, manifests, zips and import file.
       - run: npm test
-      - run: npx playwright install --with-deps chromium
       # The e2e tests frame a local build of the Keyfold editor at the commit
       # pinned in scripts/keyfold.mjs. Read the pin from there so the cache key
       # can't drift from it.
